@@ -93,7 +93,7 @@ Side-by-side capture of the **Create an account** (`/signup`) page (`SekThorn_e2
 
 ## Clean up
 
-- [ ] EC2 instance terminated and `aws-database-options-security-group` deleted.
-- [ ] RDS instance `aws-dbo-sql` and Aurora cluster `aws-dbo-aurora` deleted.
-- [ ] S3 bucket emptied and deleted.
-- [ ] DynamoDB table `posts` deleted.
+- [x] EC2 instance terminated and `aws-database-options-security-group` deleted.
+- [x] RDS instance `aws-dbo-sql` and Aurora cluster `aws-dbo-aurora` deleted.
+- [x] S3 bucket emptied and deleted.
+- [x] DynamoDB table `posts` deleted.
