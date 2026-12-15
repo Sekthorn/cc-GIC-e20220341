@@ -79,7 +79,7 @@ The first calls to the newly deployed URL returned HTTP 403. I checked that `v1`
 
 ## AI note
 
-Codex assisted with the console setup, CloudShell tests, screenshots, and report. The missing-color answer was checked with `curl -i` against the deployed endpoint so that both the status and the error body were visible. A student caption was displayed in the unused center of the console header during capture.
+Codex assisted with the console setup, CloudShell tests, screenshots, and report. The missing-color answer was checked with `curl -i` against the deployed endpoint so that both the status and the error body were visible.
 
 ## Clean up
 
